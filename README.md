@@ -1,14 +1,17 @@
-### Hola, soy Juvenal (JDK / JuveDK) 👋
+### Soy Juvenal (JDK / JuveDK / JDKime) 👋
 
-**No soy programador tradicional: uso Inteligencia Artificial como herramienta principal para diseñar, dirigir, auditar y construir proyectos reales.**
+**Diseño, dirección y verificación de software asistido por Inteligencia Artificial.**
 
-Mi enfoque no consiste en memorizar sintaxis, sino en **pensar la arquitectura, exigir verificación real y no conformarme con respuestas complacientes de la IA**:
-- 🧭 **Dirección y criterio técnico**: defino los objetivos, la experiencia de uso y las reglas estrictas que deben cumplir los sistemas.
-- 🛡️ **Control de calidad implacable**: cuando noté que los modelos podían dejar código incompleto, inventar rutas o escribir pruebas falsas ("Tests Teatro"), impulsé herramientas para detectarlo automáticamente.
-- ⚙️ **Construcción asistida por IA**: trabajo principalmente en entornos de alto rendimiento (Rust, bajo nivel, CLI/MCP y automatización) guiando iteraciones hasta lograr software verificable.
+No provengo de la programación tradicional; utilizo sistemas de Inteligencia Artificial como herramienta de ejecución técnica para conceptualizar, estructurar y validar proyectos reales.
+
+Mi aporte se centra en el criterio arquitectónico y en exigir rigor verificable sobre el código generado por modelos de lenguaje:
+
+- **Especificación y arquitectura:** definición clara de requisitos, contratos entre componentes y restricciones de seguridad antes de delegar implementación.
+- **Control de calidad determinista:** desarrollo de utilidades de auditoría estática para detectar implementaciones incompletas, supresiones ciegas, derivas de contrato y pruebas vacuas.
+- **Software nativo y verificable:** prioridad por ejecutables autónomos de bajo consumo en Rust, integraciones CLI/MCP y flujos reproducibles.
 
 ---
 
-### 🚀 Proyecto destacado
+### Proyecto destacado
 
-- **[`linter-ia` (`asmlint`)](https://github.com/JuveDK/linter-ia)** — Super Linter Quirúrgico Universal en Rust puro para auditar desde código ensamblador x86/x64 y binarios PE64 hasta Rust, Go, JS/TS, Python, Web y DevOps, con detector anti-trampas de IA y modo `--gate` de verificación binaria.
+- **[`linter-ia` (`asmlint`)](https://github.com/JuveDK/linter-ia)** — Analizador estático universal en Rust nativo para entornos políglotas (ensamblador x86/x64, PE64, Rust, Go, JS/TS, Python, Web y DevOps), con auditoría anti-trampas para código generado por IA, *mutation testing* quirúrgico y compuerta binaria `--gate`.
